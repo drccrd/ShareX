@@ -57,6 +57,9 @@ namespace ShareX.ImageEffectsLib
         [DefaultValue(false), Description("If image watermark size bigger than source image then don't draw it.")]
         public bool AutoHide { get; set; }
 
+        [DefaultValue(false), Description("If the image watermark doesn't fit inside the source image, expand the canvas so it isn't cut off.")]
+        public bool ExpandCanvas { get; set; }
+
         [DefaultValue(ImageInterpolationMode.HighQualityBicubic)]
         public ImageInterpolationMode InterpolationMode { get; set; }
 
@@ -128,6 +131,12 @@ namespace ShareX.ImageEffectsLib
 
                         Point imagePosition = Helpers.GetPosition(Placement, Offset, bmp.GetSize(), imageSize);
                         Rectangle imageRectangle = new Rectangle(imagePosition, imageSize);
+
+                        if (ExpandCanvas)
+                        {
+                            bmp = ExpandCanvasToFit(bmp, imageRectangle, out Point shift);
+                            imageRectangle.Offset(shift);
+                        }
 
                         if (AutoHide && !new Rectangle(0, 0, bmp.Width, bmp.Height).Contains(imageRectangle))
                         {

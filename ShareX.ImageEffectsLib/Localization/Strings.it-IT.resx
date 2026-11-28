@@ -377,14 +377,23 @@ Esempio: 1,5 aumenterà il colore del pixel del 50%</value>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Non disegnare la filigrana immagine se è più grande dell’immagine di origine.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Se la filigrana immagine non entra nell’immagine di origine, espandi l’area di disegno in modo che non venga tagliata.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Indica come ridimensionare la filigrana immagine, se necessario.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Non disegnare il testo se è più grande dell’immagine di origine.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Se il testo non entra nell’immagine di origine, espandi l’area di disegno in modo che non venga tagliato.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Non disegnare la filigrana di testo se è più grande dell’immagine di origine.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Se la filigrana di testo non entra nell’immagine di origine, espandi l’area di disegno in modo che non venga tagliata.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Minimo 0,1, massimo 5,0</value>
@@ -550,6 +559,9 @@ Il valore deve essere compreso tra 1 e 100.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Sovrapposizione bordi</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Espandi area di disegno</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Fattore</value>

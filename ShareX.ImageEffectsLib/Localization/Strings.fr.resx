@@ -377,14 +377,23 @@ Exemple : 1,5 augmentera la couleur du pixel de 50 %</value>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Ne pas dessiner le filigrane d’image s’il est plus grand que l’image source.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Agrandir le canevas si le filigrane d’image ne tient pas dans l’image source, afin qu’il ne soit pas rogné.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Indique comment le filigrane d’image doit être redimensionné, si nécessaire.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Ne pas dessiner le texte s’il est plus grand que l’image source.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Agrandir le canevas si le texte ne tient pas dans l’image source, afin qu’il ne soit pas rogné.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Ne pas dessiner le filigrane de texte s’il est plus grand que l’image source.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Agrandir le canevas si le filigrane de texte ne tient pas dans l’image source, afin qu’il ne soit pas rogné.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Minimum 0,1, maximum 5,0</value>
@@ -550,6 +559,9 @@ La valeur doit être comprise entre 1 et 100.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Chevauchement des bords</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Agrandir le canevas</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Facteur</value>

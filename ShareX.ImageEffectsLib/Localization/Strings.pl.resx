@@ -377,14 +377,23 @@ Przykład: 1,5 zwiększy kolor piksela o 50%</value>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Nie rysuj znaku wodnego obrazu, jeśli jest większy niż obraz źródłowy.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Jeśli znak wodny obrazu nie mieści się w obrazie źródłowym, rozszerz płótno, aby nie został przycięty.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Określa sposób skalowania znaku wodnego obrazu, jeśli jest to konieczne.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Nie rysuj tekstu, jeśli jest większy niż obraz źródłowy.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Jeśli tekst nie mieści się w obrazie źródłowym, rozszerz płótno, aby nie został przycięty.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Nie rysuj tekstowego znaku wodnego, jeśli jest większy niż obraz źródłowy.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Jeśli tekstowy znak wodny nie mieści się w obrazie źródłowym, rozszerz płótno, aby nie został przycięty.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Minimum 0,1, maksimum 5,0</value>
@@ -550,6 +559,9 @@ Wartość musi mieścić się w zakresie od 1 do 100.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Nakładanie krawędzi</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Rozszerz płótno</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Współczynnik</value>

@@ -377,14 +377,23 @@
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>لا ترسم العلامة المائية الصورية إذا كانت أكبر من الصورة المصدر.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>إذا لم تتسع العلامة المائية الصورية داخل الصورة المصدر، فوسّع لوحة الرسم حتى لا يتم قصها.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>كيفية تغيير حجم العلامة المائية الصورية عند الحاجة.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>لا ترسم النص إذا كان أكبر من الصورة المصدر.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>إذا لم يتسع النص داخل الصورة المصدر، فوسّع لوحة الرسم حتى لا يتم قصه.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>لا ترسم العلامة المائية النصية إذا كانت أكبر من الصورة المصدر.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>إذا لم تتسع العلامة المائية النصية داخل الصورة المصدر، فوسّع لوحة الرسم حتى لا يتم قصها.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>الحد الأدنى 0.1، والحد الأقصى 5.0</value>
@@ -550,6 +559,9 @@
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>تداخل الحواف</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>توسيع لوحة الرسم</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>المعامل</value>

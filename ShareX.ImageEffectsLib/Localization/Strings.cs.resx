@@ -377,14 +377,23 @@ Příklad: 1,5 zvýší barvu pixelu o 50 %</value>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Pokud je obrázkový vodoznak větší než zdrojový obrázek, nevykreslovat jej.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Pokud se obrázkový vodoznak nevejde do zdrojového obrázku, rozšířit plátno, aby nebyl oříznut.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Způsob změny velikosti obrázkového vodoznaku, pokud se má měnit.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Pokud je text větší než zdrojový obrázek, nevykreslovat jej.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Pokud se text nevejde do zdrojového obrázku, rozšířit plátno, aby nebyl oříznut.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Pokud je textový vodoznak větší než zdrojový obrázek, nevykreslovat jej.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Pokud se textový vodoznak nevejde do zdrojového obrázku, rozšířit plátno, aby nebyl oříznut.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Min. 0,1, max. 5,0</value>
@@ -550,6 +559,9 @@ Hodnota musí být od 1 do 100.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Překrytí okrajů</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Rozšířit plátno</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Faktor</value>

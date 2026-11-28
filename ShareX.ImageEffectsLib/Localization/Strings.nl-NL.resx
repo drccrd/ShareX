@@ -377,14 +377,23 @@ Voorbeeld: 1,5 verhoogt de kleur van de pixel met 50%</value>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Teken het afbeeldingswatermerk niet als het groter is dan de bronafbeelding.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Vergroot het canvas als het afbeeldingswatermerk niet binnen de bronafbeelding past, zodat het niet wordt afgesneden.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Bepaalt hoe het afbeeldingswatermerk zo nodig wordt geschaald.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Teken de tekst niet als deze groter is dan de bronafbeelding.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Vergroot het canvas als de tekst niet binnen de bronafbeelding past, zodat deze niet wordt afgesneden.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Teken het tekstwatermerk niet als het groter is dan de bronafbeelding.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Vergroot het canvas als het tekstwatermerk niet binnen de bronafbeelding past, zodat het niet wordt afgesneden.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Minimum 0,1, maximum 5,0</value>
@@ -550,6 +559,9 @@ De waarde moet tussen 1 en 100 liggen.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Randoverlap</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Canvas vergroten</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Factor</value>

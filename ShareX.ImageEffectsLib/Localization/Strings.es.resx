@@ -377,14 +377,23 @@ Ejemplo: 1,5 aumentará el color del píxel un 50 %</value>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>No dibujar la marca de agua de imagen si es mayor que la imagen de origen.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Ampliar el lienzo si la marca de agua de imagen no cabe dentro de la imagen de origen, para que no se recorte.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Indica cómo se redimensionará la marca de agua de imagen, si es necesario.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>No dibujar el texto si es mayor que la imagen de origen.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Ampliar el lienzo si el texto no cabe dentro de la imagen de origen, para que no se recorte.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>No dibujar la marca de agua de texto si es mayor que la imagen de origen.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Ampliar el lienzo si la marca de agua de texto no cabe dentro de la imagen de origen, para que no se recorte.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Mínimo 0,1, máximo 5,0</value>
@@ -550,6 +559,9 @@ El valor debe estar entre 1 y 100.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Superposición de bordes</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Ampliar lienzo</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Factor</value>

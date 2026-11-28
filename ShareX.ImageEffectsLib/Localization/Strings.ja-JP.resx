@@ -377,14 +377,23 @@
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>画像の透かしが元の画像より大きい場合は描画しません。</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>画像の透かしが元の画像に収まらない場合は、切れないようにキャンバスを拡張します。</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>必要に応じて画像の透かしを拡大縮小する方法です。</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>テキストが元の画像より大きい場合は描画しません。</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>テキストが元の画像に収まらない場合は、切れないようにキャンバスを拡張します。</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>テキストの透かしが元の画像より大きい場合は描画しません。</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>テキストの透かしが元の画像に収まらない場合は、切れないようにキャンバスを拡張します。</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>最小 0.1、最大 5.0</value>
@@ -550,6 +559,9 @@
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>縁の重なり</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>キャンバスを拡張</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>係数</value>

@@ -377,14 +377,23 @@
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>如果图像水印大于源图像，则不绘制它。</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>如果图像水印无法完全放入源图像，则扩展画布，使其不被裁切。</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>确定必要时如何缩放图像水印。</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>如果文字大于源图像，则不绘制它。</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>如果文字无法完全放入源图像，则扩展画布，使其不被裁切。</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>如果文字水印大于源图像，则不绘制它。</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>如果文字水印无法完全放入源图像，则扩展画布，使其不被裁切。</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>最小值 0.1，最大值 5.0</value>
@@ -550,6 +559,9 @@
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>边缘重叠</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>扩展画布</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>系数</value>

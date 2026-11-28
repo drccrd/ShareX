@@ -377,14 +377,23 @@ Exemplo: 1,5 aumentará a cor do pixel em 50%</value>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Não desenhar a marca-d’água de imagem se ela for maior que a imagem de origem.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Expandir a tela se a marca-d’água de imagem não couber na imagem de origem, para que ela não seja cortada.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Define como a marca-d’água de imagem deve ser redimensionada, se necessário.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Não desenhar o texto se ele for maior que a imagem de origem.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Expandir a tela se o texto não couber na imagem de origem, para que ele não seja cortado.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Não desenhar a marca-d’água de texto se ela for maior que a imagem de origem.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Expandir a tela se a marca-d’água de texto não couber na imagem de origem, para que ela não seja cortada.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Mínimo 0,1, máximo 5,0</value>
@@ -550,6 +559,9 @@ O valor deve estar entre 1 e 100.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Sobreposição das bordas</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Expandir tela</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Fator</value>

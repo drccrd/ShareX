@@ -377,14 +377,23 @@
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>اگر واترمارک تصویری از تصویر منبع بزرگ‌تر باشد، آن را رسم نکن.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>اگر واترمارک تصویری در تصویر منبع جا نشود، بوم را گسترش بده تا بریده نشود.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>نحوه تغییر اندازه واترمارک تصویری در صورت نیاز.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>اگر متن از تصویر منبع بزرگ‌تر باشد، آن را رسم نکن.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>اگر متن در تصویر منبع جا نشود، بوم را گسترش بده تا بریده نشود.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>اگر واترمارک متنی از تصویر منبع بزرگ‌تر باشد، آن را رسم نکن.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>اگر واترمارک متنی در تصویر منبع جا نشود، بوم را گسترش بده تا بریده نشود.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>حداقل 0.1، حداکثر 5.0</value>
@@ -550,6 +559,9 @@
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>هم‌پوشانی لبه</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>گسترش بوم</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>ضریب</value>

@@ -221,15 +221,21 @@ namespace ShareX.ImageEffectsLib.Localization
 
         public static string ImageEffectPropertyDescription_DrawImage_AutoHide => ResourceManager.GetString("ImageEffectPropertyDescription_DrawImage_AutoHide", resourceCulture) ?? string.Empty;
 
+        public static string ImageEffectPropertyDescription_DrawImage_ExpandCanvas => ResourceManager.GetString("ImageEffectPropertyDescription_DrawImage_ExpandCanvas", resourceCulture) ?? string.Empty;
+
         public static string ImageEffect_DrawParticles => ResourceManager.GetString("ImageEffect_DrawParticles", resourceCulture) ?? string.Empty;
 
         public static string ImageEffect_DrawText => ResourceManager.GetString("ImageEffect_DrawText", resourceCulture) ?? string.Empty;
 
         public static string ImageEffectPropertyDescription_DrawText_AutoHide => ResourceManager.GetString("ImageEffectPropertyDescription_DrawText_AutoHide", resourceCulture) ?? string.Empty;
 
+        public static string ImageEffectPropertyDescription_DrawText_ExpandCanvas => ResourceManager.GetString("ImageEffectPropertyDescription_DrawText_ExpandCanvas", resourceCulture) ?? string.Empty;
+
         public static string ImageEffect_DrawTextEx => ResourceManager.GetString("ImageEffect_DrawTextEx", resourceCulture) ?? string.Empty;
 
         public static string ImageEffectPropertyDescription_DrawTextEx_AutoHide => ResourceManager.GetString("ImageEffectPropertyDescription_DrawTextEx_AutoHide", resourceCulture) ?? string.Empty;
+
+        public static string ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas => ResourceManager.GetString("ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas", resourceCulture) ?? string.Empty;
 
         public static string ImageEffect_EdgeDetect => ResourceManager.GetString("ImageEffect_EdgeDetect", resourceCulture) ?? string.Empty;
 
@@ -404,6 +410,8 @@ namespace ShareX.ImageEffectsLib.Localization
         public static string ImageEffectProperty_DrawTextShadow => ResourceManager.GetString("ImageEffectProperty_DrawTextShadow", resourceCulture) ?? string.Empty;
 
         public static string ImageEffectProperty_EdgeOverlap => ResourceManager.GetString("ImageEffectProperty_EdgeOverlap", resourceCulture) ?? string.Empty;
+
+        public static string ImageEffectProperty_ExpandCanvas => ResourceManager.GetString("ImageEffectProperty_ExpandCanvas", resourceCulture) ?? string.Empty;
 
         public static string ImageEffectProperty_Factor => ResourceManager.GetString("ImageEffectProperty_Factor", resourceCulture) ?? string.Empty;
 

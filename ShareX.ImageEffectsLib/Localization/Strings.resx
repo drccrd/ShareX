@@ -377,14 +377,23 @@ Example 1.5 will increase color of pixel 50%</value>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>If image watermark size bigger than source image then don't draw it.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>If the image watermark doesn't fit inside the source image, expand the canvas so it isn't cut off.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>How the image watermark should be rescaled, if at all.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>If text size bigger than source image then don't draw it.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>If the text doesn't fit inside the source image, expand the canvas so it isn't cut off.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>If text watermark size bigger than source image then don't draw it.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>If the text watermark doesn't fit inside the source image, expand the canvas so it isn't cut off.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Min 0.1, Max 5.0</value>
@@ -550,6 +559,9 @@ Value need to be between 1 to 100.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Edge overlap</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Expand canvas</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Factor</value>

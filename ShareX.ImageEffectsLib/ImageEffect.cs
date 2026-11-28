@@ -24,9 +24,11 @@
 #endregion License Information (GPL v3)
 
 using Newtonsoft.Json;
+using ShareX.HelpersLib;
 using ShareX.ImageEffectsLib.Localization;
 using SkiaSharp;
 using System.ComponentModel;
+using System.Drawing;
 
 namespace ShareX.ImageEffectsLib
 {
@@ -45,6 +47,23 @@ namespace ShareX.ImageEffectsLib
         }
 
         public abstract SKBitmap Apply(SKBitmap bmp);
+
+        protected static SKBitmap ExpandCanvasToFit(SKBitmap bmp, Rectangle bounds, out Point shift)
+        {
+            ImageMargins margin = new ImageMargins(Math.Max(0, -bounds.Left), Math.Max(0, -bounds.Top),
+                Math.Max(0, bounds.Right - bmp.Width), Math.Max(0, bounds.Bottom - bmp.Height));
+            shift = new Point(margin.Left, margin.Top);
+
+            SKBitmap bmpResult = SkiaImageHelpers.AddCanvas(bmp, margin);
+
+            if (bmpResult == null)
+            {
+                return bmp;
+            }
+
+            bmp.Dispose();
+            return bmpResult;
+        }
 
         protected virtual string GetSummary()
         {

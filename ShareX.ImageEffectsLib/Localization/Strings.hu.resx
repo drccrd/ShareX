@@ -377,14 +377,23 @@ Példa: 1,5 érték 50%-kal növeli a képpont színét</value>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Ne rajzolja meg a képvízjelet, ha az nagyobb a forrásképnél.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Ha a képvízjel nem fér el a forrásképen belül, bővítse ki a vásznat, hogy ne vágódjon le.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Meghatározza, hogyan legyen átméretezve a képvízjel, ha szükséges.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Ne rajzolja meg a szöveget, ha az nagyobb a forrásképnél.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Ha a szöveg nem fér el a forrásképen belül, bővítse ki a vásznat, hogy ne vágódjon le.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Ne rajzolja meg a szöveges vízjelet, ha az nagyobb a forrásképnél.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Ha a szöveges vízjel nem fér el a forrásképen belül, bővítse ki a vásznat, hogy ne vágódjon le.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Minimum 0,1, maximum 5,0</value>
@@ -550,6 +559,9 @@ Az értéknek 1 és 100 között kell lennie.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Szélek átfedése</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Vászon kibővítése</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Tényező</value>

@@ -377,14 +377,23 @@ Eksempel: 1,5 forøger pixlens farve med 50 %</value>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Tegn ikke billedvandmærket, hvis det er større end kildebilledet.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Udvid arbejdsområdet, hvis billedvandmærket ikke kan være inden for kildebilledet, så det ikke bliver beskåret.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Hvordan billedvandmærket skal skaleres, hvis det overhovedet skal skaleres.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Tegn ikke teksten, hvis den er større end kildebilledet.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Udvid arbejdsområdet, hvis teksten ikke kan være inden for kildebilledet, så den ikke bliver beskåret.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Tegn ikke tekstvandmærket, hvis det er større end kildebilledet.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Udvid arbejdsområdet, hvis tekstvandmærket ikke kan være inden for kildebilledet, så det ikke bliver beskåret.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Min 0,1, max 5,0</value>
@@ -550,6 +559,9 @@ Værdien skal være mellem 1 og 100.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Kantoverlapning</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Udvid arbejdsområde</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Faktor</value>

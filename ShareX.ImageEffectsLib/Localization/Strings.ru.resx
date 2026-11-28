@@ -377,14 +377,23 @@
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Не рисовать водяной знак изображения, если он больше исходного изображения.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Если водяной знак изображения не помещается в исходное изображение, расширить холст, чтобы он не обрезался.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Определяет способ масштабирования водяного знака изображения, если это необходимо.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Не рисовать текст, если он больше исходного изображения.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Если текст не помещается в исходное изображение, расширить холст, чтобы он не обрезался.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Не рисовать текстовый водяной знак, если он больше исходного изображения.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Если текстовый водяной знак не помещается в исходное изображение, расширить холст, чтобы он не обрезался.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Минимум 0,1, максимум 5,0</value>
@@ -550,6 +559,9 @@
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Перекрытие краёв</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Расширять холст</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Коэффициент</value>

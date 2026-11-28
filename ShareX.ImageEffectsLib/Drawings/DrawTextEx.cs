@@ -48,6 +48,9 @@ namespace ShareX.ImageEffectsLib
         [DefaultValue(false), Description("If text size bigger than source image then don't draw it.")]
         public bool AutoHide { get; set; }
 
+        [DefaultValue(false), Description("If the text doesn't fit inside the source image, expand the canvas so it isn't cut off.")]
+        public bool ExpandCanvas { get; set; }
+
         private FontSafe fontSafe = new FontSafe();
 
         [DefaultValue(typeof(ImageFont), "Arial, 36pt")]
@@ -147,6 +150,15 @@ namespace ShareX.ImageEffectsLib
             Size size = new((int)Math.Ceiling(bounds.Width) + 1, (int)Math.Ceiling(bounds.Height) + 1);
             Point position = Helpers.GetPosition(Placement, Offset, bmp.GetSize(), size);
             Rectangle rectangle = new(position, size);
+            if (ExpandCanvas)
+            {
+                int strokeOverflow = Outline && OutlineSize > 0 ? (int)Math.Ceiling(OutlineSize / 2f) : 0;
+                Rectangle drawnBounds = Rectangle.Inflate(rectangle, strokeOverflow, strokeOverflow);
+                if (Shadow) drawnBounds = Rectangle.Union(drawnBounds, drawnBounds.LocationOffset(ShadowOffset));
+                bmp = ExpandCanvasToFit(bmp, drawnBounds, out Point shift);
+                position.Offset(shift);
+                rectangle.Offset(shift);
+            }
             if (AutoHide && !new Rectangle(0, 0, bmp.Width, bmp.Height).Contains(rectangle)) return bmp;
             path.Transform(SKMatrix.CreateTranslation(position.X - bounds.Left, position.Y - bounds.Top));
             using SKCanvas canvas = new(bmp);

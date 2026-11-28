@@ -377,14 +377,23 @@ Beispiel: 1,5 erhöht die Farbe des Pixels um 50 %</value>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Das Bildwasserzeichen nicht zeichnen, wenn es größer als das Quellbild ist.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Die Leinwand erweitern, wenn das Bildwasserzeichen nicht in das Quellbild passt, damit es nicht abgeschnitten wird.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Legt fest, wie das Bildwasserzeichen gegebenenfalls skaliert wird.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Den Text nicht zeichnen, wenn er größer als das Quellbild ist.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Die Leinwand erweitern, wenn der Text nicht in das Quellbild passt, damit er nicht abgeschnitten wird.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Das Textwasserzeichen nicht zeichnen, wenn es größer als das Quellbild ist.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Die Leinwand erweitern, wenn das Textwasserzeichen nicht in das Quellbild passt, damit es nicht abgeschnitten wird.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Minimum 0,1, Maximum 5,0</value>
@@ -550,6 +559,9 @@ Der Wert muss zwischen 1 und 100 liegen.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Kantenüberlappung</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Leinwand erweitern</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Faktor</value>

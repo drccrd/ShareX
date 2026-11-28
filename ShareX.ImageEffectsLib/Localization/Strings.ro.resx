@@ -377,14 +377,23 @@ Exemplu: 1,5 va crește culoarea pixelului cu 50%</value>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Nu desenați filigranul de imagine dacă este mai mare decât imaginea sursă.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Extindeți pânza dacă filigranul de imagine nu încape în imaginea sursă, astfel încât să nu fie tăiat.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Stabilește modul de redimensionare a filigranului de imagine, dacă este necesar.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Nu desenați textul dacă este mai mare decât imaginea sursă.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Extindeți pânza dacă textul nu încape în imaginea sursă, astfel încât să nu fie tăiat.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Nu desenați filigranul text dacă este mai mare decât imaginea sursă.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Extindeți pânza dacă filigranul text nu încape în imaginea sursă, astfel încât să nu fie tăiat.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Minim 0,1, maxim 5,0</value>
@@ -550,6 +559,9 @@ Valoarea trebuie să fie între 1 și 100.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Suprapunere margini</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Extindere pânză</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Factor</value>

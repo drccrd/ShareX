@@ -377,14 +377,23 @@
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Görüntü filigranı kaynak görüntüden büyükse çizme.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Görüntü filigranı kaynak görüntüye sığmazsa kesilmemesi için tuvali genişlet.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Görüntü filigranının gerekirse nasıl yeniden ölçeklendirileceği.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Metin kaynak görüntüden büyükse çizme.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Metin kaynak görüntüye sığmazsa kesilmemesi için tuvali genişlet.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Metin filigranı kaynak görüntüden büyükse çizme.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Metin filigranı kaynak görüntüye sığmazsa kesilmemesi için tuvali genişlet.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>En az 0,1, en çok 5,0</value>
@@ -550,6 +559,9 @@ Değer 1 ile 100 arasında olmalıdır.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Kenar örtüşmesi</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Tuvali genişlet</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Çarpan</value>

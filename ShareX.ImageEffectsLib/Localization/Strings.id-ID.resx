@@ -377,14 +377,23 @@ Contoh: 1,5 akan meningkatkan warna piksel sebesar 50%</value>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Jangan gambar tanda air gambar jika lebih besar daripada gambar sumber.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Perluas kanvas jika tanda air gambar tidak muat di dalam gambar sumber agar tidak terpotong.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Menentukan cara mengubah skala tanda air gambar jika diperlukan.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Jangan gambar teks jika lebih besar daripada gambar sumber.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Perluas kanvas jika teks tidak muat di dalam gambar sumber agar tidak terpotong.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Jangan gambar tanda air teks jika lebih besar daripada gambar sumber.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Perluas kanvas jika tanda air teks tidak muat di dalam gambar sumber agar tidak terpotong.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Minimum 0,1, maksimum 5,0</value>
@@ -550,6 +559,9 @@ Nilai harus antara 1 dan 100.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Tumpang-tindih tepi</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Perluas kanvas</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Faktor</value>

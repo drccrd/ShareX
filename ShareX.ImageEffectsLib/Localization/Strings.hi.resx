@@ -377,14 +377,23 @@
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>यदि छवि वॉटरमार्क स्रोत छवि से बड़ा हो तो उसे न बनाएँ।</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>यदि छवि वॉटरमार्क स्रोत छवि में न समाए तो कैनवास बढ़ाएँ ताकि वह कटे नहीं।</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>छवि वॉटरमार्क का आकार कैसे बदला जाए, यदि आवश्यक हो।</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>यदि पाठ स्रोत छवि से बड़ा हो तो उसे न बनाएँ।</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>यदि पाठ स्रोत छवि में न समाए तो कैनवास बढ़ाएँ ताकि वह कटे नहीं।</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>यदि पाठ वॉटरमार्क स्रोत छवि से बड़ा हो तो उसे न बनाएँ।</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>यदि पाठ वॉटरमार्क स्रोत छवि में न समाए तो कैनवास बढ़ाएँ ताकि वह कटे नहीं।</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>न्यूनतम 0.1, अधिकतम 5.0</value>
@@ -550,6 +559,9 @@
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>किनारा अतिव्यापन</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>कैनवास बढ़ाएँ</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>गुणक</value>

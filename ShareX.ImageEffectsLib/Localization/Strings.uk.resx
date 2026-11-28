@@ -377,14 +377,23 @@
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Не малювати водяний знак зображення, якщо він більший за вихідне зображення.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Якщо водяний знак зображення не вміщується у вихідне зображення, розширити полотно, щоб він не обрізався.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Визначає спосіб масштабування водяного знака зображення, якщо це необхідно.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Не малювати текст, якщо він більший за вихідне зображення.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Якщо текст не вміщується у вихідне зображення, розширити полотно, щоб він не обрізався.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Не малювати текстовий водяний знак, якщо він більший за вихідне зображення.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Якщо текстовий водяний знак не вміщується у вихідне зображення, розширити полотно, щоб він не обрізався.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Мінімум 0,1, максимум 5,0</value>
@@ -550,6 +559,9 @@
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Перекриття країв</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Розширювати полотно</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Коефіцієнт</value>

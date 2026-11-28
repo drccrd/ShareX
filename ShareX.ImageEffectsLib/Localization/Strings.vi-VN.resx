@@ -377,14 +377,23 @@ Ví dụ: 1,5 sẽ tăng màu của điểm ảnh 50%</value>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Không vẽ hình mờ hình ảnh nếu nó lớn hơn hình ảnh nguồn.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Nếu hình mờ hình ảnh không vừa trong hình ảnh nguồn, mở rộng khung vẽ để nó không bị cắt.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Xác định cách thay đổi tỷ lệ hình mờ hình ảnh khi cần.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Không vẽ văn bản nếu nó lớn hơn hình ảnh nguồn.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Nếu văn bản không vừa trong hình ảnh nguồn, mở rộng khung vẽ để nó không bị cắt.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Không vẽ hình mờ văn bản nếu nó lớn hơn hình ảnh nguồn.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Nếu hình mờ văn bản không vừa trong hình ảnh nguồn, mở rộng khung vẽ để nó không bị cắt.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Tối thiểu 0,1, tối đa 5,0</value>
@@ -550,6 +559,9 @@ Giá trị phải nằm trong khoảng từ 1 đến 100.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Chồng lấn cạnh</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Mở rộng khung vẽ</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Hệ số</value>

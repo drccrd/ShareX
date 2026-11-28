@@ -45,6 +45,9 @@ namespace ShareX.ImageEffectsLib
         [DefaultValue(false), Description("If text watermark size bigger than source image then don't draw it.")]
         public bool AutoHide { get; set; }
 
+        [DefaultValue(false), Description("If the text watermark doesn't fit inside the source image, expand the canvas so it isn't cut off.")]
+        public bool ExpandCanvas { get; set; }
+
         private FontSafe textFontSafe = new FontSafe();
 
         [DefaultValue(typeof(ImageFont), "Arial, 11.25pt")]
@@ -142,6 +145,13 @@ namespace ShareX.ImageEffectsLib
             Size size = new(Padding.Horizontal + textSize.Width, Padding.Vertical + textSize.Height);
             Point position = Helpers.GetPosition(Placement, Offset, bmp.GetSize(), size);
             Rectangle rectangle = new(position, size);
+            if (ExpandCanvas)
+            {
+                int borderOverflow = DrawBorder ? Math.Max(1, BorderSize) / 2 : 0;
+                bmp = ExpandCanvasToFit(bmp, Rectangle.Inflate(rectangle, borderOverflow, borderOverflow), out Point shift);
+                position.Offset(shift);
+                rectangle.Offset(shift);
+            }
             if (AutoHide && !new Rectangle(0, 0, bmp.Width, bmp.Height).Contains(rectangle)) return bmp;
             using SKCanvas canvas = new(bmp);
             using SKPath path = new();

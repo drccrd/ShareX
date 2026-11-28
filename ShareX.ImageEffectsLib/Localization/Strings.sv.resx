@@ -377,14 +377,23 @@ Exempel: 1,5 ökar bildpunktens färg med 50 %</value>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>Rita inte bildvattenstämpeln om den är större än källbilden.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>Utöka arbetsytan om bildvattenstämpeln inte får plats i källbilden, så att den inte beskärs.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>Hur bildvattenstämpeln ska skalas om, om den alls ska skalas om.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>Rita inte texten om den är större än källbilden.</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>Utöka arbetsytan om texten inte får plats i källbilden, så att den inte beskärs.</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>Rita inte textvattenstämpeln om den är större än källbilden.</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>Utöka arbetsytan om textvattenstämpeln inte får plats i källbilden, så att den inte beskärs.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>Min 0,1, max 5,0</value>
@@ -550,6 +559,9 @@ Värdet måste vara mellan 1 och 100.</value>
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>Kantöverlappning</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>Utöka arbetsytan</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>Faktor</value>

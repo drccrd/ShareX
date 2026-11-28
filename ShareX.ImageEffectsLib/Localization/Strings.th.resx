@@ -377,14 +377,23 @@
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
     <value>หากลายน้ำรูปภาพใหญ่กว่ารูปภาพต้นฉบับ จะไม่วาดลายน้ำ</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawImage_ExpandCanvas" xml:space="preserve">
+    <value>หากลายน้ำรูปภาพไม่พอดีภายในรูปภาพต้นฉบับ จะขยายผืนผ้าใบเพื่อไม่ให้ลายน้ำถูกตัด</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>วิธีปรับมาตราส่วนลายน้ำรูปภาพ หากจำเป็น</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
     <value>หากข้อความใหญ่กว่ารูปภาพต้นฉบับ จะไม่วาดข้อความ</value>
   </data>
+  <data name="ImageEffectPropertyDescription_DrawTextEx_ExpandCanvas" xml:space="preserve">
+    <value>หากข้อความไม่พอดีภายในรูปภาพต้นฉบับ จะขยายผืนผ้าใบเพื่อไม่ให้ข้อความถูกตัด</value>
+  </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
     <value>หากลายน้ำข้อความใหญ่กว่ารูปภาพต้นฉบับ จะไม่วาดลายน้ำ</value>
+  </data>
+  <data name="ImageEffectPropertyDescription_DrawText_ExpandCanvas" xml:space="preserve">
+    <value>หากลายน้ำข้อความไม่พอดีภายในรูปภาพต้นฉบับ จะขยายผืนผ้าใบเพื่อไม่ให้ลายน้ำถูกตัด</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>ต่ำสุด 0.1, สูงสุด 5.0</value>
@@ -550,6 +559,9 @@
   </data>
   <data name="ImageEffectProperty_EdgeOverlap" xml:space="preserve">
     <value>การซ้อนทับขอบ</value>
+  </data>
+  <data name="ImageEffectProperty_ExpandCanvas" xml:space="preserve">
+    <value>ขยายผืนผ้าใบ</value>
   </data>
   <data name="ImageEffectProperty_Factor" xml:space="preserve">
     <value>ตัวคูณ</value>
